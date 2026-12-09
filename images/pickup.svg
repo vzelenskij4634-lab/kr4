@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+<defs><pattern id="trees" width="49" height="42" patternUnits="userSpaceOnUse"><circle cx="23" cy="21" r="8" fill="#acc0a0"/><circle cx="26" cy="17" r="5" fill="#b9c9ae"/></pattern></defs>
+<rect width="640" height="420" fill="#ede6d3"/>
+<path d="M170 420 Q270 175 640 80 V420" fill="#cdd8b7"/><path d="M210 420 Q290 205 640 100 V420" fill="url(#trees)"/>
+<g fill="none" stroke="#fff9e8" stroke-width="8"><path d="M-20 240 235 -20 M30 290 310 -10 M-20 83 180 173 M60 0 233 99 M385 425 600 125 M250 330 570 420 M300 260 640 335"/></g>
+<path d="M20 450 Q170 115 660 -8" fill="none" stroke="#85afaf" stroke-width="114"/>
+<path d="M42 451 Q200 140 660 4" fill="none" stroke="#a2c3bd" stroke-width="3" stroke-dasharray="35 15"/>
+<path d="M88 450 Q197 160 660 56" fill="none" stroke="#fdf7e5" stroke-width="12"/>
+<path d="M-25 210 265 445" fill="none" stroke="#56685e" stroke-width="22"/><path d="M-25 210 265 445" fill="none" stroke="#e8dcc0" stroke-width="15"/>
+<g font-family="Arial,sans-serif" fill="#2c473e"><text x="260" y="106" transform="rotate(-23 260 106)" font-size="21">Москва-река</text><text x="334" y="215" transform="rotate(-22 334 215)" font-size="19">Крымская набережная</text><text x="408" y="338" font-size="24">Музеон</text><text x="20" y="245" transform="rotate(39 20 245)" font-size="16">Крымский мост</text></g>
+<path d="M200 292 Q173 265 173 247 A27 27 0 0 1 227 247 Q227 265 200 292Z" fill="#a9452d" stroke="#fff7df" stroke-width="4"/><circle cx="200" cy="247" r="9" fill="#fff7df"/>
+</svg>

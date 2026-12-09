@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>http://localhost:8000/index.html</loc></url>
+  <url><loc>http://localhost:8000/catalog.html</loc></url>
+  <url><loc>http://localhost:8000/product.html?id=1</loc></url>
+  <url><loc>http://localhost:8000/product.html?id=2</loc></url>
+  <url><loc>http://localhost:8000/product.html?id=3</loc></url>
+  <url><loc>http://localhost:8000/product.html?id=4</loc></url>
+  <url><loc>http://localhost:8000/product.html?id=5</loc></url>
+  <url><loc>http://localhost:8000/product.html?id=6</loc></url>
+  <url><loc>http://localhost:8000/product.html?id=7</loc></url>
+  <url><loc>http://localhost:8000/product.html?id=8</loc></url>
+  <url><loc>http://localhost:8000/product.html?id=9</loc></url>
+  <url><loc>http://localhost:8000/order.html</loc></url>
+  <url><loc>http://localhost:8000/contacts.html</loc></url>
+  <url><loc>http://localhost:8000/collections.html</loc></url>
+  <url><loc>http://localhost:8000/studio.html</loc></url>
+  <url><loc>http://localhost:8000/guide.html</loc></url>
+</urlset>
